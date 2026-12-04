@@ -22,8 +22,8 @@ The original five-second 1920 × 1080 composition is at `remotion-intro/src/Haru
 ## Personalize
 
 - Replace `public/images/zeyad-saleh.jpg` with a new portrait if desired.
-- Update the email and social placeholders in `src/App.jsx`.
+- Update social placeholders in `src/App.jsx`.
 - Add actual project/demo links and revise project descriptions in the `projects` array in `src/App.jsx`.
-- Update the `YOUR-REPOSITORY` placeholder in `vite.config.js` for GitHub Pages project hosting. The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the `main` branch. In the repository settings, set Pages to use GitHub Actions.
+- The Vite base path is set for the `harutokage-portfolio` GitHub repository. If you rename the repository, update it in `vite.config.js`. The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the `main` branch. In the repository settings, set Pages to use GitHub Actions.
 
 The portfolio intentionally uses link placeholders rather than invented contact details or project URLs.

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "homepage": "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/",
+  "homepage": "https://harutokage.github.io/harutokage-portfolio/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

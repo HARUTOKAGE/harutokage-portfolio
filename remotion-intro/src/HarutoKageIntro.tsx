@@ -21,7 +21,7 @@ export const HarutoKageIntro: React.FC = () => {
   });
   return <AbsoluteFill style={{background:'#030304',overflow:'hidden',opacity:fade}}>
     <AbsoluteFill style={{transform:`scale(${zoom})`}}>
-      <Img src={require('../public/harutokage-logo.jpg')} style={{width:'100%',height:'100%',objectFit:'cover'}} />
+      <Img src={require('../public/harutokage-logo.jpg')} style={{width:'100%',height:'100%',objectFit:'cover',filter:'grayscale(1)'}} />
     </AbsoluteFill>
     <AbsoluteFill>
       <svg width="100%" height="100%" viewBox={`0 0 ${width} ${height}`}>
@@ -31,7 +31,7 @@ export const HarutoKageIntro: React.FC = () => {
           <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
         </defs>
         <ellipse cx={width/2} cy={height/2} rx={580} ry={410} fill="none" stroke={red} strokeWidth="3" opacity=".23" transform={`rotate(${frame*.35} ${width/2} ${height/2})`}/>
-        <ellipse cx={width/2} cy={height/2} rx={650} ry={470} fill="none" stroke="#d9a441" strokeWidth="1.5" opacity=".18" transform={`rotate(${-frame*.22} ${width/2} ${height/2})`}/>
+        <ellipse cx={width/2} cy={height/2} rx={650} ry={470} fill="none" stroke="#e93a43" strokeWidth="1.5" opacity=".18" transform={`rotate(${-frame*.22} ${width/2} ${height/2})`}/>
         {particles}
         <rect x={sweep-220} y="0" width="150" height={height} fill="url(#beam)" transform="skewX(-18)" opacity=".8"/>
         <rect width={width} height={height} fill="url(#vignette)"/>
