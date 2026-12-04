@@ -28,7 +28,7 @@ function Header() {
     ['home', 'about', 'skills', 'projects', 'contact'].forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
     return () => obs.disconnect();
   }, []);
-  return <header className="header"><a className="wordmark" href="#home" onClick={() => setOpen(false)}>H<span>/</span>K</a><nav className={open ? 'nav open' : 'nav'}>{['Home', ...nav].map(label => <a className={active === label ? 'active' : ''} href={`#${label.toLowerCase()}`} key={label} onClick={() => setOpen(false)}>{label}</a>)}</nav><a className="header-cta" href="#contact">Let’s talk <ArrowUpRight size={14}/></a><button className="menu-button" onClick={() => setOpen(!open)} aria-label="Toggle menu">{open ? <X/> : <Menu/>}</button></header>;
+  return <header className="header"><a className="wordmark" href="#home" onClick={() => setOpen(false)} aria-label="HarutoKage home"><img className="brand-logo" src={`${import.meta.env.BASE_URL}images/harutokage-logo.png`} alt="HARUTOKAGE" /></a><nav className={open ? 'nav open' : 'nav'}>{['Home', ...nav].map(label => <a className={active === label ? 'active' : ''} href={`#${label.toLowerCase()}`} key={label} onClick={() => setOpen(false)}>{label}</a>)}</nav><a className="header-cta" href="#contact">Let’s talk <ArrowUpRight size={14}/></a><button className="menu-button" onClick={() => setOpen(!open)} aria-label="Toggle menu">{open ? <X/> : <Menu/>}</button></header>;
 }
 
 function SectionTitle({ index, title, aside }) { return <div className="section-title"><span className="eyebrow">{index} <i>/</i> {title}</span>{aside && <span className="section-aside">{aside}</span>}</div>; }
@@ -67,7 +67,7 @@ export default function App() {
 
         <section id="contact" className="contact section-wrap section-pad"><SectionTitle index="04" title="CONTACT" aside="OPEN TO GOOD IDEAS"/><div className="contact-inner"><div><span className="eyebrow">HAVE SOMETHING IN MIND?</span><h2>Let’s make<br/><em>it matter.</em></h2></div><div className="contact-side"><p>I’m always glad to hear about thoughtful projects, collaborations, or just a good conversation about the web.</p><a className="contact-link" href="mailto:salehziad04@gmail.com">salehziad04@gmail.com <ArrowUpRight size={18}/></a><a className="contact-link" href="tel:+201013644816">+20 101 364 4816 <ArrowUpRight size={18}/></a><div className="social-links"><a href="https://github.com/HARUTOKAGE" target="_blank" rel="noreferrer"><Github size={16}/> GitHub <ArrowUpRight size={13}/></a><a href="https://instagram.com/YOUR_USERNAME" target="_blank" rel="noreferrer"><Instagram size={16}/> Instagram <ArrowUpRight size={13}/></a></div></div></div><div className="contact-stamp">HK<span>✳</span></div></section>
       </main>
-      <footer className="footer section-wrap"><a className="wordmark" href="#home">H<span>/</span>K</a><span>© 2026 ZEYAD MOHAMED SALEH</span><a href="#home">BACK TO TOP ↑</a><span>BUILT WITH CARE · CAIRO</span></footer>
+      <footer className="footer section-wrap"><a className="wordmark" href="#home" aria-label="HarutoKage home"><img className="brand-logo" src={`${import.meta.env.BASE_URL}images/harutokage-logo.png`} alt="HARUTOKAGE" /></a><span>© 2026 ZEYAD MOHAMED SALEH</span><a href="#home">BACK TO TOP ↑</a><span>BUILT WITH CARE · CAIRO</span></footer>
     </div>
   </>;
 }

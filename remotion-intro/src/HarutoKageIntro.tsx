@@ -21,7 +21,7 @@ export const HarutoKageIntro: React.FC = () => {
   });
   return <AbsoluteFill style={{background:'#030304',overflow:'hidden',opacity:fade}}>
     <AbsoluteFill style={{transform:`scale(${zoom})`}}>
-      <Img src={require('../public/harutokage-logo.jpg')} style={{width:'100%',height:'100%',objectFit:'cover',filter:'grayscale(1)'}} />
+      <Img src={require('../public/harutokage-logo.png')} style={{width:'100%',height:'100%',objectFit:'contain'}} />
     </AbsoluteFill>
     <AbsoluteFill>
       <svg width="100%" height="100%" viewBox={`0 0 ${width} ${height}`}>
